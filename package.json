@@ -1,6 +1,6 @@
 {
   "name": "@tradejs/strategy-diamond",
-  "version": "0.1.3",
+  "version": "0.1.4",
   "description": "Diamond looks for a reversal when a price range widens, narrows, and then breaks.",
   "type": "module",
   "packageManager": "yarn@4.13.0",
