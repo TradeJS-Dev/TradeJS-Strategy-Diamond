@@ -1,6 +1,9 @@
 # @tradejs/strategy-diamond
 
-TradeJS strategy plugin providing `Diamond` on the 15-minute timeframe.
+Diamond looks for a reversal when a price range widens, narrows, and then
+breaks. It runs on 15-minute candles.
+
+[See examples and configuration in the TradeJS Marketplace](https://tradejs.dev/marketplace/diamond).
 
 ## Strategy overview
 
